@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dado Tea Lunch Special</title>
+    <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+            margin: 20px;
+        }
+        .container {
+            width: 380px;
+            border: 1px solid #333;
+            padding: 15px;
+        }
+        h1 {
+            font-size: 24px;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+        p {
+            margin: 5px 0;
+            font-size: 14px;
+        }
+        fieldset {
+            border: 1px solid #999;
+            margin-bottom: 12px;
+            padding: 10px;
+        }
+        legend {
+            font-size: 13px;
+            color: #333;
+            padding: 0 4px;
+        }
+        .group-label {
+            font-weight: bold;
+            font-size: 13px;
+            display: block;
+            margin-top: 8px;
+            margin-bottom: 3px;
+        }
+        .group-label:first-of-type {
+            margin-top: 0;
+        }
+        label {
+            font-size: 13px;
+            display: block;
+            margin-bottom: 2px;
+        }
+        input[type="text"] {
+            width: 140px;
+            margin-bottom: 10px;
+        }
+        .extra-option {
+            margin-top: 12px;
+        }
+        select {
+            font-size: 13px;
+            margin-bottom: 10px;
+        }
+        button {
+            margin-top: 5px;
+            padding: 3px 10px;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Dado Tea Lunch Special</h1>
+    
+    <p>
+        Monday through Friday<br>
+        11am &ndash; 3pm<br>
+        $9.95 plus tax
+    </p>
+    <br>
+    <p>Includes sandwich, snack, and drink.</p>
+    <br>
+
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Order Information</legend>
+            
+            <label for="name" class="group-label">Name</label>
+            <input type="text" id="name" name="name">
+
+            <label><input type="radio" name="order_type" value="here"> Here</label>
+            <label><input type="radio" name="order_type" value="togo"> To Go</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Sandwiches</legend>
+
+            <span class="group-label">Monday</span>
+            <label><input type="radio" name="sandwich" value="tomato_mozzarella"> Tomato Mozzarella</label>
+            <label><input type="radio" name="sandwich" value="chicken_salad"> Chicken Salad</label>
+
+            <span class="group-label">Tuesday</span>
+            <label><input type="radio" name="sandwich" value="greek_salad_wrap"> Greek Salad Wrap</label>
+            <label><input type="radio" name="sandwich" value="toto_wrap"> Toto Wrap</label>
+
+            <span class="group-label">Wednesday</span>
+            <label><input type="radio" name="sandwich" value="red_pepper_hummus"> Red Pepper Hummus</label>
+            <label><input type="radio" name="sandwich" value="roasted_turkey"> Roasted Turkey</label>
+
+            <span class="group-label">Thursday</span>
+            <label><input type="radio" name="sandwich" value="carrot_ginger_hummus"> Carrot-Ginger Hummus Wrap</label>
+            <label><input type="radio" name="sandwich" value="egg_salad"> Egg Salad</label>
+
+            <span class="group-label">Friday</span>
+            <label><input type="radio" name="sandwich" value="dado_wrap"> Dado Wrap</label>
+            <label><input type="radio" name="sandwich" value="tuna_salad"> Tuna Salad</label>
+
+            <div class="extra-option">
+                <label><input type="checkbox" name="gluten_free" value="yes"> Gluten Free Bread (75&cent; extra)</label>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Snack</legend>
+
+            <span class="group-label">Snacks</span>
+            <label><input type="radio" name="snack" value="apple"> Apple</label>
+            <label><input type="radio" name="snack" value="banana"> Banana</label>
+            <label><input type="radio" name="snack" value="potato_chips"> Potato Chips</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Drink</legend>
+
+            <label for="drinks" class="group-label">Drinks</label>
+            <select id="drinks" name="drinks">
+                <option value="hot_black_tea">Hot Black Tea - Keemun</option>
+                <option value="iced_black_tea">Iced Black Tea - Keemun</option>
+                <option value="hot_green_tea">Hot Green Tea - Sencha</option>
+                <option value="iced_green_tea">Iced Green Tea - Sencha</option>
+                <option value="coffee">Hot Coffee</option>
+                <option value="iced_coffee">Iced Coffee</option>
+                <option value="organic_peppermint">Organic Peppermint</option>
+                <option value="bubble_tea">Bubble Tea ($1.50 extra)</option>
+            </select>
+
+            <div class="extra-option">
+                <label><input type="checkbox" name="large_drink" value="yes"> Large drink (75&cent; extra)</label>
+            </div>
+        </fieldset>
+
+        <button type="submit">Place Order</button>
+    </form>
+</div>
+
+</body>
+</html>
